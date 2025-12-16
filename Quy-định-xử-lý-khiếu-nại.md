@@ -80,4 +80,4 @@ Nếu một trong hai bên sử dụng ngôn từ xúc phạm trên nền tảng
 
  
 
-Lưu ý quan trọng: Binance có quyền ngừng cung cấp dịch vụ nếu người dùng bất hợp tác trong quá trình này.
+### **Lưu ý quan trọng: Binance có quyền ngừng cung cấp dịch vụ nếu người dùng bất hợp tác trong quá trình này.**
